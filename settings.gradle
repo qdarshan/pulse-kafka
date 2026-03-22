@@ -1,0 +1,5 @@
+rootProject.name = 'pulse'
+
+include 'pulse-commons'
+include 'pulse-ingestion'
+include 'pulse-processor'
